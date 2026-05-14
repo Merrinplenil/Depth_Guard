@@ -1,0 +1,77 @@
+{
+  "report_meta": {
+    "timestamp": "2026-05-14T12:32:00.944839",
+    "source": "dataset",
+    "constraints": {
+      "CRITICAL_DISTANCE_m": 1.0,
+      "MIN_VOLUME_SIZE_cm3": 20
+    }
+  },
+  "scene_summary": {
+    "total_objects": 4,
+    "hazard_count": 1,
+    "safe_count": 2,
+    "ignored_count": 1,
+    "scene_alert": true,
+    "overcrowded": false,
+    "final_decision": "Loading Zone Blocked"
+  },
+  "detections": [
+    {
+      "object_id": "Obj_101",
+      "label": "Cardboard Box",
+      "confidence": 1.0,
+      "depth_m": 0.8,
+      "volume_cm3": 125.0,
+      "status": "HAZARD",
+      "bbox": [
+        100,
+        200,
+        150,
+        250
+      ]
+    },
+    {
+      "object_id": "Obj_102",
+      "label": "Human",
+      "confidence": 1.0,
+      "depth_m": 2.5,
+      "volume_cm3": 10800.0,
+      "status": "SAFE",
+      "bbox": [
+        400,
+        150,
+        460,
+        330
+      ]
+    },
+    {
+      "object_id": "Obj_103",
+      "label": "Pallet",
+      "confidence": 1.0,
+      "depth_m": 1.2,
+      "volume_cm3": 3000.0,
+      "status": "SAFE",
+      "bbox": [
+        600,
+        500,
+        700,
+        530
+      ]
+    },
+    {
+      "object_id": "Obj_104",
+      "label": "Small Tool",
+      "confidence": 1.0,
+      "depth_m": 0.5,
+      "volume_cm3": 10.0,
+      "status": "IGNORE",
+      "bbox": [
+        250,
+        300,
+        260,
+        310
+      ]
+    }
+  ]
+}

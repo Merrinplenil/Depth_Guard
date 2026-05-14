@@ -1,0 +1,9 @@
+{
+  "CRITICAL_DISTANCE": 1.0,
+  "MIN_VOLUME_SIZE": 20,
+  "MAX_OBJECTS": 10,
+  "ZONES": {
+    "Zone_A": "0-2m",
+    "Zone_B": "2m+"
+  }
+}

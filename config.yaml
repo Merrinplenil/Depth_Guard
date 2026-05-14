@@ -1,0 +1,29 @@
+# Depth-Guard Configuration
+# Modify these values to test different "stress" scenarios
+
+capacity:
+  CRITICAL_DISTANCE: 1.0        # metres — objects closer than this are HAZARD
+  MIN_VOLUME_SIZE: 20           # cm³  — objects smaller than this are IGNORED
+  MAX_OBJECTS: 10               # alert if more than this many objects detected
+
+depth:
+  model: "MiDaS_small"         # MiDaS variant: DPT_Large | DPT_Hybrid | MiDaS_small
+  scale_factor: 5.0            # scale raw MiDaS output to approximate metres
+  min_depth: 0.2               # metres — clamp minimum depth
+  max_depth: 10.0              # metres — clamp maximum depth
+
+detection:
+  model: "yolov8n.pt"          # YOLOv8 variant: yolov8n | yolov8s | yolov8m
+  confidence: 0.4              # minimum detection confidence (0-1)
+  iou_threshold: 0.45          # NMS IOU threshold
+
+camera:
+  fx: 525.0                    # focal length x (pixels) — default for 640x480
+  fy: 525.0                    # focal length y (pixels)
+  cx: 320.0                    # principal point x
+  cy: 240.0                    # principal point y
+
+output:
+  save_report: true
+  save_visualization: true
+  report_format: "json"        # json | csv

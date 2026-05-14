@@ -1,0 +1,34 @@
+[
+  {
+    "object_id": "Obj_101",
+    "label": "Cardboard Box",
+    "confidence": 1.0,
+    "depth_m": 0.8,
+    "volume_cm3": 125.0,
+    "bbox": [100, 200, 150, 250]
+  },
+  {
+    "object_id": "Obj_102",
+    "label": "Human",
+    "confidence": 1.0,
+    "depth_m": 2.5,
+    "volume_cm3": 10800.0,
+    "bbox": [400, 150, 460, 330]
+  },
+  {
+    "object_id": "Obj_103",
+    "label": "Pallet",
+    "confidence": 1.0,
+    "depth_m": 1.2,
+    "volume_cm3": 3000.0,
+    "bbox": [600, 500, 700, 530]
+  },
+  {
+    "object_id": "Obj_104",
+    "label": "Small Tool",
+    "confidence": 1.0,
+    "depth_m": 0.5,
+    "volume_cm3": 10.0,
+    "bbox": [250, 300, 260, 310]
+  }
+]

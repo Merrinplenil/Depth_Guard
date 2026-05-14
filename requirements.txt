@@ -1,0 +1,18 @@
+# Depth-Guard Requirements
+# Install with: pip install -r requirements.txt
+
+# Core CV & ML
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+ultralytics>=8.0.0          # YOLOv8
+
+# Depth estimation (MiDaS via torch hub — auto-downloaded)
+timm>=0.9.0                 # required by MiDaS DPT models
+
+# Numerics & visualization
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Config & utilities
+pyyaml>=6.0

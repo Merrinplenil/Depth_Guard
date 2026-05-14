@@ -1,0 +1,49 @@
+{
+  "report_meta": {
+    "timestamp": "2026-05-14T12:35:57.417465",
+    "source": "yourimage",
+    "constraints": {
+      "CRITICAL_DISTANCE_m": 1.0,
+      "MIN_VOLUME_SIZE_cm3": 20
+    }
+  },
+  "scene_summary": {
+    "total_objects": 2,
+    "hazard_count": 0,
+    "safe_count": 2,
+    "ignored_count": 0,
+    "scene_alert": false,
+    "overcrowded": false,
+    "final_decision": "Loading Zone Clear"
+  },
+  "detections": [
+    {
+      "object_id": "OBJ_001",
+      "label": "person",
+      "confidence": 0.908,
+      "depth_m": 1.921,
+      "volume_cm3": 2114505.69,
+      "status": "SAFE",
+      "bbox": [
+        68.37804412841797,
+        202.35693359375,
+        419.1767883300781,
+        903.4237670898438
+      ]
+    },
+    {
+      "object_id": "OBJ_002",
+      "label": "potted plant",
+      "confidence": 0.419,
+      "depth_m": 2.957,
+      "volume_cm3": 6351802.33,
+      "status": "SAFE",
+      "bbox": [
+        464.88763427734375,
+        2.3824539184570312,
+        779.5768432617188,
+        720.1099243164062
+      ]
+    }
+  ]
+}
